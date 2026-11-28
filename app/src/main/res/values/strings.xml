@@ -1,0 +1,155 @@
+<resources>
+    <string name="app_name">Дыхание</string>
+
+    <!-- Navigation -->
+    <string name="nav_breathing">Дыхание</string>
+    <string name="nav_metronome">Метроном</string>
+    <string name="nav_sounds">Звуки</string>
+
+    <!-- Breathing Practices -->
+    <string name="practice_coherent_title">Когерентное</string>
+    <string name="practice_coherent_desc">Ровный ритм для баланса нервной системы и сердечного пульса</string>
+    <string name="practice_box_title">По квадрату</string>
+    <string name="practice_box_desc">Четыре равные фазы для ясного ума и глубокой собранности</string>
+    <string name="practice_478_title">Дыхание 4–7–8</string>
+    <string name="practice_478_desc">Удлинённый выдох для быстрого расслабления и спокойного сна</string>
+    <string name="practice_resonant_title">Резонанс 4–6</string>
+    <string name="practice_resonant_desc">Мягкое преобладание выдоха над вдохом для снятия напряжения</string>
+    <string name="practice_energize_title">Бодрость 3–1–3</string>
+    <string name="practice_energize_desc">Светлый ритмичный вдох с короткой паузой для утренней ясности</string>
+    <string name="practice_custom_title">Свой ритм</string>
+    <string name="practice_custom_desc">Полностью свободная настройка всех фаз с шагом 0,5 секунды</string>
+
+    <!-- Breathing Phases -->
+    <string name="phase_inhale">Вдох</string>
+    <string name="phase_hold_in">Задержка</string>
+    <string name="phase_exhale">Выдох</string>
+    <string name="phase_hold_out">Пауза</string>
+    <string name="phase_ready">Готовы начать</string>
+    <string name="phase_completed">Практика завершена</string>
+
+    <!-- Breathing UI -->
+    <string name="breathing_cycles_format">Цикл %1$d</string>
+    <string name="breathing_cycle_duration_format">Цикл: %1$s сек</string>
+    <string name="breathing_fine_tune">Настройка фаз (шаг 0,5 сек)</string>
+    <string name="breathing_start">Начать</string>
+    <string name="breathing_pause">Пауза</string>
+    <string name="breathing_resume">Продолжить</string>
+    <string name="breathing_reset">Сбросить</string>
+    <string name="breathing_timer_label">Таймер</string>
+    <string name="breathing_timer_infinite">Без лимита</string>
+    <string name="breathing_timer_minutes_format">%1$d мин</string>
+    <string name="breathing_choose_practice">Выбор практики</string>
+    <string name="breathing_reset_preset">Сбросить к стандарту</string>
+    <string name="breathing_sec_short">сек</string>
+    <string name="breathing_skip_phase">Выкл</string>
+
+    <!-- Metronome UI -->
+    <string name="metronome_title">Маятниковый метроном</string>
+    <string name="metronome_bpm_unit">BPM</string>
+    <string name="metronome_interval_format">%1$s сек / удар</string>
+    <string name="metronome_tempo_deep">Глубокий покой</string>
+    <string name="metronome_tempo_very_slow">Очень медленно</string>
+    <string name="metronome_tempo_slow">Спокойный ритм</string>
+    <string name="metronome_tempo_moderate">Умеренный шаг</string>
+    <string name="metronome_tempo_active">Живой пульс</string>
+    <string name="metronome_tap_tempo">Тап-темп</string>
+    <string name="metronome_sound_label">Звук удара</string>
+    <string name="metronome_accent_label">Акцент</string>
+    <string name="metronome_accent_none">Нет</string>
+    <string name="metronome_accent_every_format">На 1 из %1$d</string>
+    <string name="metronome_start">Запустить</string>
+    <string name="metronome_stop">Остановить</string>
+    <string name="metronome_quick_tempos">Быстрый выбор темпа</string>
+
+    <!-- Sounds Studio UI -->
+    <string name="sounds_title">Звуковая студия</string>
+    <string name="sounds_subtitle">Гибкая настройка колоколов, дыхания и атмосферы</string>
+    <string name="sounds_mixer_section">Микшер и баланс громкости</string>
+    <string name="sounds_breath_cues_volume">Колокольчики (вдох / выдох)</string>
+    <string name="sounds_metronome_volume">Метроном</string>
+    <string name="sounds_ambient_volume">Фоновый звук (природа)</string>
+    <string name="mixer_quick_title">Микшер звуков</string>
+    <string name="mixer_mute">Выключить канал</string>
+    <string name="mixer_unmute">Включить канал</string>
+    <string name="mixer_test_mix">Проверить баланс</string>
+    <string name="sounds_ambient_secondary_title">Второй фоновый слой (микс)</string>
+    <string name="sounds_ambient_secondary_balance">Уровень второго слоя</string>
+    <string name="cd_open_mixer">Открыть микшер громкости</string>
+    <string name="sounds_breathing_section">Звуки фаз дыхания</string>
+    <string name="sounds_inhale_cue">Звук вдоха</string>
+    <string name="sounds_exhale_cue">Звук выдоха</string>
+    <string name="sounds_hold_cue">Звук задержки и паузы</string>
+    <string name="sounds_pitch_label">Тональность колоколов</string>
+    <string name="sounds_pitch_semitones_format">%1$s полут.</string>
+    <string name="sounds_pitch_test">Прослушать</string>
+    <string name="sounds_cue_mode_section">Режим звукового сопровождения</string>
+    <string name="sounds_ambient_section">Фоновые звуки природы</string>
+    <string name="sounds_ambient_always_on">Фон играет постоянно</string>
+    <string name="sounds_ambient_always_on_desc">Продолжать звучание фона даже когда практика на паузе</string>
+    <string name="sounds_ambient_preview_play">Включить фон</string>
+    <string name="sounds_ambient_preview_stop">Остановить фон</string>
+    <string name="sounds_theme_section">Оформление</string>
+    <string name="theme_dark">Ночное</string>
+    <string name="theme_light">Светлое</string>
+    <string name="theme_system">Системное</string>
+    <string name="sounds_pick_dialog_title">Выберите инструмент</string>
+    <string name="sounds_done">Готово</string>
+
+    <!-- Cue Sound Names -->
+    <string name="cue_none">Без звука</string>
+    <string name="cue_none_desc">Только визуальный ритм</string>
+    <string name="cue_tibetan_low">Тибетская чаша · До</string>
+    <string name="cue_tibetan_low_desc">Глубокая чаша 256 Гц с долгим обертоном</string>
+    <string name="cue_tibetan_mid">Тибетская чаша · Соль</string>
+    <string name="cue_tibetan_mid_desc">Тёплое сердечное звучание 396 Гц</string>
+    <string name="cue_tibetan_high">Тибетская чаша · Ля</string>
+    <string name="cue_tibetan_high_desc">Светлая гармоничная чаша 432 Гц</string>
+    <string name="cue_rin_bell">Храмовый колокол Рин</string>
+    <string name="cue_rin_bell_desc">Чистый буддийский колокол 494 Гц</string>
+    <string name="cue_tingsha">Колокольчик Тингша</string>
+    <string name="cue_tingsha_desc">Звонкие тибетские тарелочки 659 Гц</string>
+    <string name="cue_temple_gong">Храмовый гонг</string>
+    <string name="cue_temple_gong_desc">Низкий бархатный гонг 146 Гц</string>
+    <string name="cue_mokugyo_low">Мокугё · Низкий</string>
+    <string name="cue_mokugyo_low_desc">Деревянный буддийский барабан (глубокий)</string>
+    <string name="cue_mokugyo_high">Мокугё · Высокий</string>
+    <string name="cue_mokugyo_high_desc">Деревянный буддийский барабан (звонкий)</string>
+    <string name="cue_metronome_click">Щелчок метронома</string>
+    <string name="cue_metronome_click_desc">Чёткий деревянный механический тик</string>
+    <string name="cue_soft_breath">Воздушный тон</string>
+    <string name="cue_soft_breath_desc">Мягкий флейтовый перелив вдоха и выдоха</string>
+
+    <!-- Breathing Cue Modes -->
+    <string name="cue_mode_phase_start">В начале фазы</string>
+    <string name="cue_mode_phase_start_desc">Звук колокола или метронома фиксирует каждый вдох и выдох</string>
+    <string name="cue_mode_continuous">Плавный поток + сигнал</string>
+    <string name="cue_mode_continuous_desc">Мягкий музыкальный перелив сопровождает вдох и выдох</string>
+    <string name="cue_mode_second_tick">С отсчётом секунд</string>
+    <string name="cue_mode_second_tick_desc">Сигнал фазы и деликатный тик метронома каждую секунду</string>
+
+    <!-- Ambient Soundscapes -->
+    <string name="ambient_none">Тишина</string>
+    <string name="ambient_none_desc">Только чистые звуки практики</string>
+    <string name="ambient_ocean">Шум моря</string>
+    <string name="ambient_ocean_desc">Мягкий накат волн и береговой прибой</string>
+    <string name="ambient_rain">Тихий дождь</string>
+    <string name="ambient_rain_desc">Ровный тёплый дождь с лёгкими каплями</string>
+    <string name="ambient_wind">Горный ветер</string>
+    <string name="ambient_wind_desc">Плавное дыхание ветра в долине</string>
+    <string name="ambient_stream">Лесной ручей</string>
+    <string name="ambient_stream_desc">Светлое журчание проточной воды</string>
+    <string name="ambient_om_drone">Ом-резонанс</string>
+    <string name="ambient_om_drone_desc">Бархатный медитативный дрон 136,1 Гц</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_decrease_duration">Уменьшить длительность на полсекунды</string>
+    <string name="cd_increase_duration">Увеличить длительность на полсекунды</string>
+    <string name="cd_decrease_bpm">Уменьшить темп</string>
+    <string name="cd_increase_bpm">Увеличить темп</string>
+    <string name="cd_preview_sound">Прослушать звук</string>
+    <string name="cd_toggle_ambient">Включить или выключить фоновый звук</string>
+    <string name="cd_sanctuary_banner">Иллюстрация медитативного пространства на закате у воды</string>
+    <string name="cd_select_practice">Выбрать дыхательную практику</string>
+    <string name="cd_reset_practice">Сбросить текущую сессию</string>
+</resources>

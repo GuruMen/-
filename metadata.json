@@ -1,0 +1,6 @@
+{
+  "name": "Дыхание",
+  "description": "Приложение для медитации и дыхательных практик с маятниковым метрономом, буддийскими колокольчиками и звуками природы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
