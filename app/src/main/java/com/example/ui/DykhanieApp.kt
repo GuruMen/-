@@ -216,6 +216,7 @@ private fun TabContentHost(
                 onSetAmbientVolume = viewModel::setAmbientVolume,
                 onToggleAmbientMute = viewModel::toggleAmbientMute,
                 onTestMix = viewModel::testAudioMix,
+                onSetDailyGoalMinutes = viewModel::setDailyGoalMinutes,
                 onOpenSoundsTab = { viewModel.selectTab(AppTab.SOUNDS) },
             )
             AppTab.METRONOME -> MetronomeScreen(

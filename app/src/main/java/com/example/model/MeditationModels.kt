@@ -187,6 +187,32 @@ data class MeditationSettings(
     }.ifEmpty { listOf(BreathingPhase.INHALE, BreathingPhase.EXHALE) }
 }
 
+data class DailyProgressEntry(
+    val dateKey: String,
+    val dayShortLabel: String,
+    val totalSeconds: Int,
+    val sessionsCount: Int,
+    val isToday: Boolean = false,
+)
+
+data class DailyProgressSummary(
+    val todayDateKey: String = "",
+    val todaySeconds: Int = 0,
+    val todaySessions: Int = 0,
+    val todayCycles: Int = 0,
+    val dailyGoalMinutes: Int = 10,
+    val currentStreakDays: Int = 0,
+    val totalAllTimeSeconds: Int = 0,
+    val totalAllTimeSessions: Int = 0,
+    val last7Days: List<DailyProgressEntry> = emptyList(),
+) {
+    val goalProgressFraction: Float
+        get() {
+            val goalSec = (dailyGoalMinutes * 60).coerceAtLeast(60)
+            return (todaySeconds.toFloat() / goalSec.toFloat()).coerceIn(0f, 1f)
+        }
+}
+
 fun formatHalfSecond(seconds: Float): String {
     val roundedHalf = (seconds * 2f).toInt() / 2f
     return if (roundedHalf % 1f == 0f) {
